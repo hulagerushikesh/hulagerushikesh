@@ -13,11 +13,17 @@ Every number below links to a live site, a published package, or a script you ca
 
 ### Proof of work
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
 #### [Atlas](https://github.com/hulagerushikesh/atlas)
 Agentic RAG that cites every sentence and grades how well its own answer is backed.
 
-- **0.99** of claims backed by a passage, **0.77** answer match, **₹0.20** a question <sub>(16 labelled questions, 2026-11-03)</sub>
-- [Live demo](https://atlas.hulage.in)
+**0.99** claims backed by a passage, **0.77** answer match, **₹0.20** a question<br>
+<sub>16 labelled questions, 2026-11-03</sub>
+
+[Live demo](https://atlas.hulage.in)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
@@ -25,31 +31,45 @@ Agentic RAG that cites every sentence and grades how well its own answer is back
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Cloud Run](https://img.shields.io/badge/Cloud_Run-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 
+</td>
+<td width="50%" valign="top">
+
 #### [VisionTrack](https://github.com/hulagerushikesh/visiontrack)
 Multi-object tracker built from scratch on NumPy (Kalman filter, Hungarian solver, ByteTrack), used to test which standard tricks actually help on MOT17 and DanceTrack.
 
-- Scores match `trackeval` to within **1.4e-3**, and negative results are reported too
-- [Live site](https://visiontrack.hulage.in) and [`pip install visiontrack-mot`](https://pypi.org/project/visiontrack-mot/)
+Scores match `trackeval` to within **1.4e-3**, with honest negative results reported
+
+[Live site](https://visiontrack.hulage.in) and [`pip install visiontrack-mot`](https://pypi.org/project/visiontrack-mot/)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 #### [visiontrack-cpp](https://pypi.org/project/visiontrack-cpp/)
 C++ port of the VisionTrack tracker. The NumPy version is the reference, and every release must match it bit for bit.
 
-- **55 to 96 times** faster, with **identical** trajectories and scores
-- [`pip install visiontrack-cpp`](https://pypi.org/project/visiontrack-cpp/)
+**55 to 96 times** faster, with **identical** trajectories and scores
+
+[`pip install visiontrack-cpp`](https://pypi.org/project/visiontrack-cpp/)
 
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
 ![Eigen](https://img.shields.io/badge/Eigen-6E2C91?style=flat-square)
 
+</td>
+<td width="50%" valign="top">
+
 #### [Finertia](https://github.com/hulagerushikesh/Finertia)
 Backtester built to say when a good-looking trading result is luck: it runs six overfitting checks on every result.
 
-- Of **129** Nifty 50 strategies, **4** survived honest testing, backed by **856** backend tests
-- [Live demo](https://finertia.hulage.in/demo) and [the Nifty 50 study](https://finertia.hulage.in/writeup/nifty-50)
+Of **129** Nifty 50 strategies, **4** survived honest testing, backed by **856** backend tests
+
+[Live demo](https://finertia.hulage.in/demo) and [Study](https://finertia.hulage.in/writeup/nifty-50)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
@@ -57,15 +77,24 @@ Backtester built to say when a good-looking trading result is luck: it runs six 
 ![Firebase](https://img.shields.io/badge/Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 #### [sextant](https://github.com/hulagerushikesh/sextant)
 Searches your own documents from any AI assistant through an MCP server, names the file and page behind each answer, and measures how well its search works.
 
-- Runs on your machine, with **no account and no key**
-- [`pip install sextant-kb`](https://pypi.org/project/sextant-kb/)
+Runs on your machine, with **no account and no key**
+
+[`pip install sextant-kb`](https://pypi.org/project/sextant-kb/)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=anthropic&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
 
 #### [CashlessIQ](https://github.com/hulagerushikesh/cashlessiq)
 Helps review cashless health-insurance pre-authorisations, with policy evidence and human approval. Money is calculated by fixed rules, never by an LLM.
@@ -73,6 +102,10 @@ Helps review cashless health-insurance pre-authorisations, with policy evidence 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+
+</td>
+</tr>
+</table>
 
 ---
 
