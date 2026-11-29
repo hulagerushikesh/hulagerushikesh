@@ -15,7 +15,7 @@ Every number below links to a live site, a published package, or a script you ca
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td valign="top">
 
 #### [Atlas](https://github.com/hulagerushikesh/atlas)
 Agentic RAG that cites every sentence and grades how well its own answer is backed.
@@ -32,7 +32,9 @@ Agentic RAG that cites every sentence and grades how well its own answer is back
 ![Cloud Run](https://img.shields.io/badge/Cloud_Run-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td valign="top">
 
 #### [VisionTrack](https://github.com/hulagerushikesh/visiontrack)
 Multi-object tracker built from scratch on NumPy (Kalman filter, Hungarian solver, ByteTrack), used to test which standard tricks actually help on MOT17 and DanceTrack.
@@ -48,7 +50,7 @@ Scores match `trackeval` to within **1.4e-3**, with honest negative results repo
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td valign="top">
 
 #### [visiontrack-cpp](https://pypi.org/project/visiontrack-cpp/)
 C++ port of the VisionTrack tracker. The NumPy version is the reference, and every release must match it bit for bit.
@@ -62,7 +64,9 @@ C++ port of the VisionTrack tracker. The NumPy version is the reference, and eve
 ![Eigen](https://img.shields.io/badge/Eigen-6E2C91?style=flat-square)
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td valign="top">
 
 #### [Finertia](https://github.com/hulagerushikesh/Finertia)
 Backtester built to say when a good-looking trading result is luck: it runs six overfitting checks on every result.
@@ -80,7 +84,7 @@ Of **129** Nifty 50 strategies, **4** survived honest testing, backed by **856**
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td valign="top">
 
 #### [sextant](https://github.com/hulagerushikesh/sextant)
 Searches your own documents from any AI assistant through an MCP server, names the file and page behind each answer, and measures how well its search works.
@@ -94,7 +98,9 @@ Runs on your machine, with **no account and no key**
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td valign="top">
 
 #### [CashlessIQ](https://github.com/hulagerushikesh/cashlessiq)
 Helps review cashless health-insurance pre-authorisations, with policy evidence and human approval. Money is calculated by fixed rules, never by an LLM.
