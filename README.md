@@ -6,6 +6,8 @@ Every number below links to a live site, a published package, or a script you ca
 
 [![Website](https://img.shields.io/badge/hulage.in-08090b?style=flat-square&logo=googlechrome&logoColor=white)](https://hulage.in)
 [![PyPI](https://img.shields.io/badge/PyPI-3_packages-3775A9?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/user/hulagerushikesh/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rushikesh-hulage-46018522b/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:hulagerushikesh@gmail.com)
 
 ---
 
