@@ -1,8 +1,8 @@
 ### Hi, I'm Rushikesh
 
-I build systems that **check their own work**: AI search that cites and grades every answer, trackers held to their reference implementation bit for bit, and backtests that flag a result when it's probably luck.
+Backend engineer on Telstra's customer sign-in platform (OAuth 2.0, OpenID Connect, mTLS). Outside work I build AI search, trackers and backtests that **check their own work** and publish the scores.
 
-Every number below links to a live site, a published package, or a script you can re-run.
+<a href="#proof-of-work"><img src="assets/highlights.svg" alt="Highlights: Atlas 0.99 of claims backed by a source; VisionTrack within 1.4e-3 of the official scorer; visiontrack-cpp 54 to 64 times faster with identical output; Finertia 4 of 129 strategies survived testing" width="100%"></a>
 
 [![Website](https://img.shields.io/badge/hulage.in-08090b?style=flat-square&logo=googlechrome&logoColor=white)](https://hulage.in)
 [![PyPI](https://img.shields.io/badge/PyPI-3_packages-3775A9?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/user/hulagerushikesh/)
@@ -18,6 +18,9 @@ Every number below links to a live site, a published package, or a script you ca
 <td valign="top">
 
 #### [Atlas](https://github.com/hulagerushikesh/atlas)
+
+<a href="https://atlas.hulage.in"><img src="assets/atlas.jpg" alt="Atlas home page: an answer with its evidence and a five-stage survey" width="100%"></a>
+
 Agentic RAG that cites every sentence and grades how well its own answer is backed.
 
 **0.99** claims backed by a passage, **0.77** answer match, **₹0.20** a question<br>
@@ -37,6 +40,9 @@ Agentic RAG that cites every sentence and grades how well its own answer is back
 <td valign="top">
 
 #### [VisionTrack](https://github.com/hulagerushikesh/visiontrack)
+
+<a href="https://visiontrack.hulage.in"><img src="assets/visiontrack.jpg" alt="VisionTrack home page" width="100%"></a>
+
 Multi-object tracker built from scratch on NumPy (Kalman filter, Hungarian solver, ByteTrack), used to test which standard tricks actually help on MOT17 and DanceTrack.
 
 Scores match `trackeval` to within **1.4e-3**, with honest negative results reported
@@ -53,9 +59,12 @@ Scores match `trackeval` to within **1.4e-3**, with honest negative results repo
 <td valign="top">
 
 #### [visiontrack-cpp](https://pypi.org/project/visiontrack-cpp/)
+
+<a href="https://pypi.org/project/visiontrack-cpp/"><img src="assets/cpp-speedup.svg" alt="Chart: the C++ port runs many times faster than the NumPy reference at every object count, with identical trajectories" width="100%"></a>
+
 C++ port of the VisionTrack tracker. The NumPy version is the reference, and every release must match it bit for bit.
 
-**55 to 96 times** faster, with **identical** trajectories and scores
+**54 to 64 times** faster on real video, with **identical** trajectories and scores
 
 [`pip install visiontrack-cpp`](https://pypi.org/project/visiontrack-cpp/)
 
@@ -69,6 +78,9 @@ C++ port of the VisionTrack tracker. The NumPy version is the reference, and eve
 <td valign="top">
 
 #### [Finertia](https://github.com/hulagerushikesh/Finertia)
+
+<a href="https://finertia.hulage.in/demo"><img src="assets/finertia.jpg" alt="Finertia demo: a momentum strategy on AAPL that lost to buy-and-hold, shown with confidence ranges" width="100%"></a>
+
 Backtester built to say when a good-looking trading result is luck: it runs six overfitting checks on every result.
 
 Of **129** Nifty 50 strategies, **4** survived honest testing, backed by **856** backend tests
@@ -147,4 +159,4 @@ Helps review cashless health-insurance pre-authorisations, with policy evidence 
 
 ---
 
-<sub>Numbers last checked 2026-11-29. Each one comes from the linked project's README, PyPI page, or live site.</sub>
+<sub>Numbers last checked 2026-12-18. Each one comes from the linked project's README, PyPI page, or live site. Screenshots taken from the live sites the same day.</sub>
